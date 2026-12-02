@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Juan P</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+
+        <a href="inicio" class="logo">Juan Pablo <br><span>Medina Nuñez</span></a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#inicio">Inicio</a></li>
+            <a href="#about">Acerca de mi</a></li>
+            <a href="#servicios">servicios</a>
+            <a href="#proyectos">Proyectos</a></li>
+            <a href="#contacto">Contacto</a></li>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="home" id="inicio">
+            <div class="home-content">
+                <h1>Hola, me llamo Juan <span>Medina</span></h1>
+                <h3>
+                    y soy <span>Desarollador de software</span>
+                </h3>
+                <div class="social-icons">
+                    <a href="#" >
+                        <i class="bx bxl-github"></i>
+                    </a>
+
+                    <a href="#" >
+                        <i class="bx bxl-linkedin-square"></i>
+                    </a>
+
+                    <a href="#" >
+                        <i class="bx bxl-instagram-alt"></i>
+                    </a>
+                </div>
+
+                <div class="btn-group">
+                    <a href="#about" class="btn">Continua</a>
+                    <a href="#contacto" class="btn">Contacto</a>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <img src="\imagenes\fotopersonal.jpg" alt="">
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-img">
+                <img src="\imagenes\fotopersonal.jpg" alt="">
+            </div>
+            <div class="about-content">
+                <h2>Un poco <span>de mi</span></h2>
+                <p>técnico en desarrollo de software, estudiante de una tecnología en análisis y desarrollo de software en el SENA, a la par de un pregrado en Física en la universidad de Antioquia.</p>
+                <a href="#servicios" class="btn">Que ofrezco?</a>
+            </div>
+        </section>
+
+        <section class="servicios" id="servicios">
+            <h2 class="encabezado">Servicios</h2>
+
+            <div class="contenido-servicios">
+
+                <div class="tarjeta-servicio">
+                    <div class="infromacion-servicio">
+                        <i class="bx bx-code-alt"></i>
+                        <h4>Desarrollo web</h4>
+                        <p>Diseño y desarrollo de sitios y aplicaciones web adaptables, intuitivas y funcionales. Creo soluciones enfocadas en las necesidades de cada proyecto, utilizando tecnologías modernas para ofrecer experiencias de usuario eficientes y accesibles.</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-servicio">
+                    <div class="infromacion-servicio">
+                        <i class="bx bx-code-curly"></i>
+                        <h4>Backend</h4>
+                        <p>Desarrollo de la lógica y funcionalidades que permiten el correcto funcionamiento de las aplicaciones. Implemento servicios, API y procesos del lado del servidor utilizando C# y ASP.NET Core, buscando soluciones organizadas, eficientes y escalables.</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-servicio">
+                    <div class="infromacion-servicio">
+                        <i class="bx bx-data"></i>
+                        <h4>Bases de datos</h4>
+                        <p>Diseño y gestión de bases de datos relacionales para almacenar, organizar y consultar información de manera eficiente. Trabajo con SQL Server y MySQL, desarrollando consultas y estructuras que facilitan la integridad y administración de los datos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proyectos" id="proyectos">
+            <h2 class="encabezado">proyectos</h2>
+            <div class="caja-proyectos">
+                <div class="tarjetas-proyectos">
+                    <img src="\imagenes\logoproyecto.jpg" alt="">
+                    <h3>Cronux</h3>
+                    <p>El demo es una plataforma que conecta a las empresas de transporte, sus conductores y los usuarios del Valle de Aburrá. La empresa gestiona rutas, tarifas, flota y conductores, el conductor recibe su asignación y reporta novedades, y el usuario descubre qué ruta tomar y dónde abordarla. Todo se actualiza al instante desde un sistema central.</p>              
+                </div>
+
+                <div class="tarjetas-proyectos">
+                    <img src="\imagenes\logoglamping.png" alt="">
+                    <h3>Cronuz</h3>
+                    <p>Glamping Addventure es un sistema de gestión diseñado para administrar y optimizar las operaciones de un establecimiento de alojamiento tipo glamping. Su propósito es facilitar la organización de la información, los procesos administrativos y la gestión de los servicios mediante una plataforma desarrollada con tecnologías web como C#, ASP.NET Core y SQL Server</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <h2 class="encabezado">Contacta <span>conmigo</span></h2>
+            <form action="#">
+                <div class="primer-grupo">
+
+                    <div class="caja-form">
+                        <input type="text" placeholder="Nombre completo">
+                        <input type="email" name="" id="" placeholder="Correo electronico">
+                    </div>
+                    <div class="caja-form">
+                        <input type="number" placeholder="Numero de telefono">
+                        <input type="text" placeholder="Asunto">
+                    </div>
+
+                </div>
+
+                <div class="segundo-grupo">
+                    <textarea name="" id=""
+                    placeholder="Tu mensaje" cols="30" rows="10"></textarea>
+                    <input type="submit" value="Enviar mensaje" class="btn">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#" >
+                <i class="bx bxl-github"></i>
+            </a>
+
+            <a href="#" >
+                <i class="bx bxl-linkedin-square"></i>
+            </a>
+
+            <a href="#" >
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+        </div>
+        <ul class="lista">
+            <li>
+                <a href="#servicios">Servicios</a>
+            </li>
+            <li>
+                <a href="#about">Acerca de mi</a>
+            </li>
+            <li>
+                <a href="#proyectos">Proyectos</a>
+            </li>
+            <li>
+                <a href="#contacto">Contacto</a>
+            </li>
+        </ul>
+
+        <p class="copyright">
+            © 2026 Juan Pablo Medina Nuñez | Todos los derechos reservados
+        </p>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
